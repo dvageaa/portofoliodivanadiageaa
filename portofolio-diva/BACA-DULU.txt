@@ -1,0 +1,7 @@
+index.html  = susunan halaman
+style.css   = tampilan dan warna
+data.js     = data diri, proyek, sertifikat, organisasi, keahlian, kontak
+script.js   = animasi dan interaksi
+
+Foto dan sertifikat sudah ada di assets/.
+Ekstrak ZIP dulu, baru buka index.html. Perlu internet untuk font dan animasi.

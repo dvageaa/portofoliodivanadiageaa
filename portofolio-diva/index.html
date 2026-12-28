@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diva Nadia Gea — Mahasiswa Ilmu Komputer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div><div id="cur"></div>
+<nav aria-label="Navigasi utama"><b>Diva Nadia Gea</b><a href="#tentang">Tentang</a><a href="#karya">Karya</a><a href="#arsip">Sertifikat</a><a href="#perjalanan">Pendidikan</a><a href="#organisasi">Organisasi</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a></nav>
+
+<section id="hero"><div class="bintang" aria-hidden="true"><i style="left:3%;top:14%;font-size:18px;animation-delay:-0s">✦</i><i style="left:47%;top:16%;font-size:12px;animation-delay:-1s">✦</i><i style="left:58%;top:72%;font-size:20px;animation-delay:-2s">✦</i><i style="left:94%;top:18%;font-size:14px;animation-delay:-1.5s">✦</i><i style="left:92%;top:84%;font-size:22px;animation-delay:-0.5s">✦</i><i style="left:6%;top:88%;font-size:12px;animation-delay:-2.5s">✦</i><i style="left:40%;top:90%;font-size:9px;animation-delay:-1s">✦</i><i style="left:68%;top:12%;font-size:10px;animation-delay:-3s">✦</i></div><i class="blob" style="left:-80px;top:8%"></i><i class="blob" style="right:0;bottom:0;animation-delay:-5s"></i><div>
+<p class="mono">Portofolio 2026. Terbuka untuk kesempatan baru.</p>
+<h1 id="nama" aria-label="Diva Nadia">Diva Nadia</h1>
+<p>Mahasiswa Ilmu Komputer di Medan. Aku suka ngoding,<br>mendesain, dan mengedit video.</p>
+</div>
+<div class="collage" data-depth="18"><div class="idcard"><i class="tali"></i><div class="fotoid"><span>DN</span><img class="foto" alt="Foto Diva Nadia"></div><h3>Diva Nadia Gea</h3><p>Ilmu Komputer<br>Universitas Negeri Medan</p><i class="kode"></i></div><b class="tag" style="left:-40px;top:12%">ngoding</b><b class="tag" style="right:-24px;top:45%;animation-delay:-1s">desain</b><b class="tag" style="left:-10px;bottom:4%;animation-delay:-2s">video editing</b></div><div id="xray" aria-hidden="true"><pre>const diva = {
+  kampus: <b>"Universitas Negeri Medan"</b>,
+  jurusan: <b>"Ilmu Komputer"</b>,
+  suka: [<b>"ngoding"</b>, <b>"desain"</b>, <b>"video"</b>],
+  cita2: <b>"UI/UX Designer"</b>,
+  status: <b>"masih terus belajar"</b>
+};
+
+diva.<em>ngobrolYuk</em>();</pre></div>
+</section>
+
+<section id="sihir" aria-label="Partikel interaktif: Diva"><canvas></canvas></section>
+
+<section id="identitas" class="kin" aria-label="Identitas"></section>
+
+<div class="marq" aria-hidden="true"><div>Ngoding ✦ Desain ✦ Video editing ✦ Musik ✦ Jogging ✦ Buku ✦ Film ✦ Bahasa baru ✦ Ngoding ✦ Desain ✦ Video editing</div></div>
+<section id="tentang" class="light split">
+<div class="photo"><span>DN</span><img class="foto" id="foto" alt="Foto Diva Nadia" loading="lazy"></div>
+<div><h2>Kenalan, yuk</h2><p>Halo, aku Diva! Aku kuliah Ilmu Komputer dan senang mencoba hal baru, dari bikin web sampai mengutak-atik desain dan video. Sekarang aku lagi mendalami pemrograman sambil belajar beberapa bahasa.</p><div class="bio" id="bio"></div></div>
+</section>
+
+<section id="karya"><h2>Yang pernah kubuat</h2><div class="pilih" role="group" aria-label="Jenis karya"><button data-tab="proj" aria-pressed="true">PROJECT</button><button data-tab="video" aria-pressed="false">VIDEO EDITING</button></div><div id="panel-proj"><div class="track" id="proj"></div><div class="row"><button data-go="proj,-1" aria-label="Proyek sebelumnya">←</button><button data-go="proj,1" aria-label="Proyek berikutnya">→</button></div></div>
+<div id="panel-video" hidden></div>
+</section>
+
+<section id="arsip" class="light"><h2>Arsip kecilku</h2><p style="margin:-1rem 0 2rem">Sertifikat yang kukumpulkan di sepanjang jalan.</p>
+<div id="certStart"></div><div id="certWrap" hidden><input id="cari" type="search" placeholder="Cari sertifikat" aria-label="Cari sertifikat"><div class="row" id="filter"></div><div class="track" id="certs"></div><div class="row"><button data-go="certs,-1" aria-label="Sertifikat sebelumnya">←</button><button data-go="certs,1" aria-label="Sertifikat berikutnya">→</button></div></div></section>
+
+<section id="perjalanan"><h2>Perjalanan pendidikanku</h2><div class="line" id="time"><div id="prog"></div></div></section>
+
+<section id="organisasi"><h2>Perjalanan organisasiku</h2><p style="margin:-1rem 0 2rem">Kepanitiaan, karya, dan kegiatan di luar kelas.</p><div class="track orgs" id="org"></div></section>
+
+<section id="keahlian" class="light"><h2>Yang aku bisa dan suka</h2><div class="skills" id="skill"></div><div id="arena" hidden></div></section>
+
+<section id="kontak"><i class="blob" style="left:30%;top:10%"></i><h2>Punya ide menarik? Yuk, ngobrol!</h2><p>Soal proyek, desain, atau sekadar rekomendasi buku, kirim saja pesan.</p><div class="row" id="sosial"></div><p class="mono" style="margin-top:80px">© 2026 Diva Nadia Gea <a href="#hero" style="margin-left:16px">Kembali ke atas ↑</a></p></section>
+
+<svg width="0" height="0" aria-hidden="true"><filter id="warp"><feTurbulence baseFrequency=".008 .05" numOctaves="1"/><feDisplacementMap id="disp" in="SourceGraphic" scale="0"/></filter></svg>
+<dialog id="modal" data-lenis-prevent aria-labelledby="mt"><button id="x" autofocus>Tutup</button><div id="mc"></div></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
